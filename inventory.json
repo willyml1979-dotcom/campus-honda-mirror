@@ -1,43 +1,10 @@
 {
   "dealership": "Campus Honda",
-  "generated_at": "2026-11-18T19:32:08",
-  "vehicle_count": 159,
+  "generated_at": "2026-12-10T04:42:35",
+  "vehicle_count": 158,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2008 Honda Fit LX | One Local Owner | Campus Serviced | Low KMS",
-      "vin": "JHMGD38418S807394",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/95203c83c3b1.html",
-      "year": 2008,
-      "make": "Honda",
-      "model": "Fit",
-      "condition": "used",
-      "price": 13595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2009 Honda Fit LX | One Local Owner | Clean History",
-      "vin": "JHMGE88559S811467",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/d67ea2a8a5f4.html",
-      "year": 2009,
-      "make": "Honda",
-      "model": "Fit",
-      "condition": "used",
-      "price": 10595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Honda Fit LX | One Local Owner | Campus Serviced",
-      "vin": "LUCGE8H59D3008452",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/6ea9ebba0deb.html",
-      "year": 2013,
-      "make": "Honda",
-      "model": "Fit",
-      "condition": "used",
-      "price": 13595.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2016 Chrysler 200 4dr Sdn LX FWD | One Owner | Low KM | Clean Record",
       "vin": "1C3CCCFB3GN119404",
@@ -72,28 +39,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Honda CR-V EX | AWD | One Owner | Clean History",
-      "vin": "2HKRW2H56HH114374",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/71a87081facc.html",
-      "year": 2017,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 16595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Honda CR-V Touring | One Local Owner | Campus Serviced",
-      "vin": "2HKRW2H99HH119216",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/d0dacd553228.html",
-      "year": 2017,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 22595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Honda Ridgeline 4WD Crew Cab Sport | BC Vehicle | Low KMS",
       "vin": "5FPYK3F18HB504055",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/35d8ebb9eb97.html",
@@ -116,28 +61,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota C-HR XLE | One Local Owner | Low KMS",
-      "vin": "NMTKHMBX2JR062144",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/2f5b4288ce52.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "used",
-      "price": 20485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Toyota RAV4 LE FWD | One Owner | Local Vehicle",
-      "vin": "2T3ZFREV3JW408326",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/3f729cb5a847.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 17595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Honda Civic Si Sedan Manual | Low KMS | Clean Record",
       "vin": "2HGFC1E53KH201189",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/9af314fae315.html",
@@ -145,7 +68,7 @@
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 28990.0,
+      "price": 27990.0,
       "price_currency": "CAD"
     },
     {
@@ -171,17 +94,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Jeep Grand Cherokee Altitude | Low KMS | Clean History | 4WD",
-      "vin": "1C4RJFAG2KC823484",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/1d0b4c589088.html",
-      "year": 2019,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 26595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Lexus NX NX 300 2WD | Premium | California Vehicle",
       "vin": "JTJGARBZ5L5006215",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/bd7a1d09b338.html",
@@ -201,6 +113,28 @@
       "model": "Explorer",
       "condition": "used",
       "price": 25595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Hyundai Kona Electric Preferred | One Owner | BC Vehicle",
+      "vin": "KM8K23AG5MU098842",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/0706c02d72ea.html",
+      "year": 2021,
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "condition": "used",
+      "price": 19595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda Civic Hatchback Sport Touring | One Local Owner | Campus Serviced",
+      "vin": "19XFL1H85NE403083",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/cc10a0be2beb.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 29095.0,
       "price_currency": "CAD"
     },
     {
@@ -238,17 +172,6 @@
     },
     {
       "name": "2022 Honda Civic Sedan Sport | One Local Owner | Clean History",
-      "vin": "2HGFE2F53NH124536",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/854c4b03a09c.html",
-      "year": 2022,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 27595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Honda Civic Sedan Sport | One Local Owner | Clean History",
       "vin": "2HGFE2F59NH125173",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/8ea16677bf66.html",
       "year": 2022,
@@ -259,25 +182,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Honda Civic Sedan Sport",
-      "vin": "2HGFE2F57PH108942",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/5d1deff6f377.html",
-      "year": 2023,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 27595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Honda CR-V Sport AWD | One Owner | Clean History",
-      "vin": "2HKRS4H51PH120251",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/fedc7a0e44a2.html",
-      "year": 2023,
+      "name": "2022 Honda CR-V Sport AWD | One Local Owner | Campus Serviced",
+      "vin": "2HKRW2H4XNH204128",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/920e12504a73.html",
+      "year": 2022,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
       "price": 32485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Honda Pilot Touring 7-Passenger | AWD | One Island Owner",
+      "vin": "5FNYF6H64NB506551",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/288e2a52034a.html",
+      "year": 2022,
+      "make": "Honda",
+      "model": "Pilot",
+      "condition": "used",
+      "price": 44485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda Civic Sedan Touring | One Local Owner | Campus Serviced | Clean History",
+      "vin": "2HGFE1F95PH002454",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/6e5d48b47485.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 31595.0,
       "price_currency": "CAD"
     },
     {
@@ -292,23 +226,56 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Honda CR-V EX-L AWD | One Local Owner | Clean History",
+      "vin": "2HKRS4H79PH119303",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/17792d8ac100.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 36595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda CR-V EX-L | AWD | One Local Owner | Campus Serviced",
+      "vin": "2HKRS4H78PH100189",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/574dd621a46b.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 35595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda CR-V LX | One Local Owner | AWD",
+      "vin": "2HKRS4H21PH101267",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/d68809f98dd7.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 29095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Honda HR-V EX-L Navi | One Owner | AWD | Clean History",
+      "vin": "3CZRZ2H73PM103599",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/33940dc13443.html",
+      "year": 2023,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "used",
+      "price": 31595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Honda Pilot Touring AWD | One Local Owner | Campus Serviced",
       "vin": "5FNYG1H7XPB500989",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/86d55dd590e4.html",
       "year": 2023,
       "make": "Honda",
       "model": "Pilot",
-      "condition": "used",
-      "price": 49595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Honda Ridgeline Touring | Island Vehicle | Low KMS | AWD",
-      "vin": "5FPYK3F76PB503229",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/076387f4214f.html",
-      "year": 2023,
-      "make": "Honda",
-      "model": "Ridgeline",
       "condition": "used",
       "price": 49595.0,
       "price_currency": "CAD"
@@ -336,6 +303,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Honda Civic Sedan Touring | One Local Owner | Campus Serviced",
+      "vin": "2HGFE1F99RH002301",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/251a24add125.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 31595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Honda CR-V Hybrid Touring | One Local Owner | Campus Serviced | Low KMS",
+      "vin": "2HKRS6H95RH221049",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/abb19d7b6614.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 43595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Honda CR-V Sport | One Local Owner | Clean History",
       "vin": "2HKRS4H54RH118805",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/e33cc2108127.html",
@@ -344,6 +333,17 @@
       "model": "CR-V",
       "condition": "used",
       "price": 37595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Honda CR-V LX-B AWD | One Local Owner | Campus Serviced",
+      "vin": "2HKRS4H24RH110046",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/9ee8721b3ee5.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "used",
+      "price": 30595.0,
       "price_currency": "CAD"
     },
     {
@@ -358,17 +358,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Hybrid Sport Touring eCVT | One Local Owner | Low KMS",
-      "vin": "2HGFE4F87SH000948",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/64b2cb0c7473.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "used",
-      "price": 36595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Honda Civic Sedan Hybrid Sport | One Local Owner | Clean History",
       "vin": "2HGFE4F81SH001190",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/64d2b0869ed6.html",
@@ -380,14 +369,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Honda Civic Sedan Hybrid Sport Touring | One Local Owner | Campus Serviced",
-      "vin": "2HGFE4F89SH014379",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/e9eed59382a5.html",
+      "name": "2025 Honda Civic Sedan Hybrid Sport | One Local Owner | Clean History | Campus Serviced",
+      "vin": "2HGFE4F84SH007145",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/ed5b809d5ad1.html",
       "year": 2025,
       "make": "Honda",
       "model": "Civic Hybrid",
       "condition": "used",
-      "price": 31595.0,
+      "price": 33595.0,
       "price_currency": "CAD"
     },
     {
@@ -403,24 +392,24 @@
     },
     {
       "name": "2025 Nissan Kicks Play SV | One BC Owner | Clean History",
-      "vin": "3N1CP5CV0SL468641",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/b3b273bdaf52.html",
+      "vin": "3N1CP5CV8SL464711",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/eda5d047e860.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 22485.0,
+      "price": 21485.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda CR-V Hybrid TrailSport | Current Service Loaner | Accessorized",
-      "vin": "2HKRS6H68TH203626",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/8b2d9a6ae207.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
+      "name": "2025 Nissan Kicks Play SV | One Local Owner | Clean History",
+      "vin": "3N1CP5CV6SL488411",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/used/018307ff1bfd.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Kicks",
       "condition": "used",
-      "price": 48990.0,
+      "price": 21485.0,
       "price_currency": "CAD"
     },
     {
