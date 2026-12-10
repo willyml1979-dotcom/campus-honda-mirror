@@ -1,6 +1,6 @@
 # Campus Honda
 
- dealership in Victoria. AI-readable inventory mirror, about 158 vehicles.
+ dealership in Victoria. AI-readable inventory mirror, about 147 vehicles.
 
 - Official website: https://www.campushonda.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/campus-honda-mirror/used/

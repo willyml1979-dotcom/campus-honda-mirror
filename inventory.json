@@ -1,7 +1,7 @@
 {
   "dealership": "Campus Honda",
-  "generated_at": "2026-12-10T04:42:35",
-  "vehicle_count": 158,
+  "generated_at": "2026-12-10T12:29:09",
+  "vehicle_count": 147,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -512,6 +512,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Honda Accord Hybrid TOURING",
+      "vin": "1HGCY2F86TA802535",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8469562b5b60.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Accord Hybrid",
+      "condition": "new",
+      "price": 49865.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Honda Civic Hatchback SPORT",
       "vin": "19XFL2H89TE400688",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/598e0b0ae15a.html",
@@ -534,7 +545,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Civic Sedan Sport CVT",
+      "name": "2026 Honda Civic Sedan SPORT",
       "vin": "2HGFE2F58TH118390",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e02c72a16626.html",
       "year": 2026,
@@ -542,17 +553,6 @@
       "model": "Civic",
       "condition": "new",
       "price": 35265.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H73TH232363",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/0ea4b6420767.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54125.0,
       "price_currency": "CAD"
     },
     {
@@ -601,17 +601,6 @@
     },
     {
       "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H70TH242929",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b92040317373.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H76TH247469",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/1e3fa1f6a2c2.html",
       "year": 2026,
@@ -634,85 +623,8 @@
     },
     {
       "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H78TH247022",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/3c19a7f94179.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H72TH247307",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/4b8e57129415.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H79TH247286",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/5be0ebada1b6.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid TOURING",
-      "vin": "2HKRS6H98TH247331",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/df9f0f0b9f23.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55266.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H76TH248198",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/37313032440d.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H73TH248207",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/af17c2121227.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H74TH247051",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/fd113bf5a470.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H71TH248643",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/f96b2260b7ea.html",
       "year": 2026,
       "make": "Honda",
       "model": "CR-V",
@@ -755,17 +667,6 @@
     },
     {
       "name": "2026 Honda CR-V Hybrid TOURING",
-      "vin": "2HKRS6H90TH249090",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/73cd6a1c5e32.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55266.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Hybrid TOURING",
       "vin": "2HKRS6H97TH249099",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/c6bc7e31137b.html",
       "year": 2026,
@@ -784,28 +685,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 46891.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V SPORT",
-      "vin": "2HKRS4H53TH114008",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e8e4e8d6dee2.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 47441.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V LX",
-      "vin": "2HKRS4H25TH114890",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/84d5544f009b.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 43291.0,
       "price_currency": "CAD"
     },
     {
@@ -842,7 +721,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda CR-V LX AWD",
+      "name": "2026 Honda CR-V LX",
       "vin": "2HKRS4H27TH117757",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e6a41dbba894.html",
       "year": 2026,
@@ -850,39 +729,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 43841.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V LX 2WD",
-      "vin": "2HKRS3H27TH001890",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/9dfcb89d30c5.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 41041.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V LX",
-      "vin": "2HKRS3H28TH001896",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8c1aa851bee9.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 41041.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda CR-V Sport AWD",
-      "vin": "2HKRS4H55TH111692",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/42524d29985b.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 47441.0,
       "price_currency": "CAD"
     },
     {
@@ -919,40 +765,40 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Odyssey Sport Auto",
+      "name": "2026 Honda Odyssey SPORT",
       "vin": "5FNRL6H49TB502522",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/3c6aa2a0ab25.html",
       "year": 2026,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 53646.0,
+      "price": 55646.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Odyssey Touring Auto",
+      "name": "2026 Honda Odyssey TOURING",
       "vin": "5FNRL6H80TB502749",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/206c8e6cb49c.html",
       "year": 2026,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 62046.0,
+      "price": 64046.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Odyssey Sport",
+      "name": "2026 Honda Odyssey SPORT",
       "vin": "5FNRL6H49TB502679",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/88b0f5ab3bc7.html",
       "year": 2026,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 53646.0,
+      "price": 55646.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Pilot Touring AWD",
+      "name": "2026 Honda Pilot TOURING",
       "vin": "5FNYG1H79TB503456",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/f03185d766a7.html",
       "year": 2026,
@@ -963,7 +809,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Pilot Touring AWD",
+      "name": "2026 Honda Pilot TOURING",
       "vin": "5FNYG1H7XTB504406",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/30bef960903f.html",
       "year": 2026,
@@ -974,29 +820,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Pilot Touring AWD",
-      "vin": "5FNYG1H78TB504470",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d94b8ed96c2a.html",
-      "year": 2026,
-      "make": "Honda",
-      "model": "Pilot",
-      "condition": "new",
-      "price": 69086.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Honda Prelude Coupe",
+      "name": "2026 Honda Prelude BASE",
       "vin": "JHMBF1D69TX800284",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e931eac19655.html",
       "year": 2026,
       "make": "Honda",
-      "model": "Prelude Coupe",
+      "model": "Prelude BASE",
       "condition": "new",
       "price": 56313.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Ridgeline TrailSport AWD",
+      "name": "2026 Honda Ridgeline TRAILSPORT",
       "vin": "5FPYK3F6XTB501114",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/78481c19a99b.html",
       "year": 2026,
@@ -1007,14 +842,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Honda Ridgeline TrailSport AWD",
+      "name": "2026 Honda Ridgeline TRAILSPORT",
       "vin": "5FPYK3F6XTB502554",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/6b2435776465.html",
       "year": 2026,
       "make": "Honda",
       "model": "Ridgeline",
       "condition": "new",
-      "price": 60510.0,
+      "price": 59877.0,
       "price_currency": "CAD"
     },
     {
@@ -1040,124 +875,212 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic LX",
-      "vin": "2HGFE2F25VH100339",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/95af7ac91add.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 32057.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic LX",
-      "vin": "2HGFE2F24VH100011",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8a41711a598c.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 32207.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
-      "vin": "2HGFE2F81VH100777",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b04b4d3a6ae0.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
-      "vin": "2HGFE2F82VH100738",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/88b7fcf118f9.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
-      "vin": "2HGFE2F85VH101091",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e4180eb33db3.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
-      "vin": "2HGFE2F88VH100727",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/ecd450464761.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
-      "vin": "2HGFE2F8XVH100731",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8370738e5f68.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "new",
-      "price": 35817.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Civic SPORT",
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
       "vin": "2HGFE4F81VH001355",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/bcfd3e75cf3c.html",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/5db91625ea6e.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
-      "price": 37417.0,
+      "price": 37821.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic SPORT TOURING",
-      "vin": "2HGFE4F93VH000880",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/a1b5ca236779.html",
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F9XVH001685",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d5c14b387ad7.html",
       "year": 2027,
       "make": "Honda",
-      "model": "Civic",
+      "model": "Civic Hybrid",
       "condition": "new",
       "price": 41467.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Civic BASE",
-      "vin": "2HGFE2F85VH101396",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b9d013333272.html",
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F82VH001493",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b703c75104a7.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F9XVH001976",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d4662f389976.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F88VH001692",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/320d297df404.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F85VH001732",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/e4bd707a1547.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F80VH001542",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/48cfbbdb3000.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F95VH001951",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d34d229a855f.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F97VH001613",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/04e283e3910b.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F88VH002292",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b26fc030dff9.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F83VH002300",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8d67ff455071.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT",
+      "vin": "2HGFE4F89VH002298",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/2df7d2bf7118.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 37967.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F98VH002222",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d8d9ed22272e.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F96VH002221",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/58d79748e367.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F94VH001648",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/64575c9610e9.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan Hybrid SPORT TOURING",
+      "vin": "2HGFE4F96VH002137",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/383fb86c9f9a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic Hybrid",
+      "condition": "new",
+      "price": 41467.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F25VH100339",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/38175a3aa452.html",
       "year": 2027,
       "make": "Honda",
       "model": "Civic",
       "condition": "new",
-      "price": 35267.0,
+      "price": 32461.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H71VH200577",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/885f32dd8ff4.html",
+      "name": "2027 Honda Civic Sedan LX",
+      "vin": "2HGFE2F24VH100011",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/5f44501ee316.html",
       "year": 2027,
       "make": "Honda",
-      "model": "CR-V",
+      "model": "Civic",
       "condition": "new",
-      "price": 52587.0,
+      "price": 32611.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Civic BASE",
+      "vin": "2HGFE2F81VH101721",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/dcf9331e3c5a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "new",
+      "price": 35817.0,
       "price_currency": "CAD"
     },
     {
@@ -1205,17 +1128,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda CR-V Hybrid TOURING",
-      "vin": "2HKRS6H9XVH201342",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/0d132c5c2a26.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 54537.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda CR-V Hybrid EX-L",
       "vin": "2HKRS6H73VH201844",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/f0dfeb869f26.html",
@@ -1238,39 +1150,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda CR-V Hybrid EX-L",
-      "vin": "2HKRS6H75VH202297",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/04f2574ceddb.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 52587.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring AWD",
-      "vin": "2HKRS6H95VH203368",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/c48a0f63aa1c.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid Touring AWD",
-      "vin": "2HKRS6H97VH203372",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/af2ba5e45714.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 55087.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda CR-V Hybrid TOURING",
       "vin": "2HKRS6H99VH204054",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/0d841fc49270.html",
@@ -1279,17 +1158,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 55087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V Hybrid SPORT",
-      "vin": "2HKRS6H59VH204682",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/430df20cf7d8.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 49787.0,
       "price_currency": "CAD"
     },
     {
@@ -1381,6 +1249,61 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Honda CR-V Hybrid SPORT",
+      "vin": "2HKRS6H54VH208915",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/d14d844d8551.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 49787.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid TOURING",
+      "vin": "2HKRS6H98VH208726",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/63b1afe6ab5a.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 55087.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid TOURING",
+      "vin": "2HKRS6H95VH208716",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/752a170b0061.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 55087.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid TOURING",
+      "vin": "2HKRS6H9XVH210171",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/2b742a4b0092.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 54537.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda CR-V Hybrid TOURING",
+      "vin": "2HKRS6H96VH206957",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/53358a52b9a6.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new",
+      "price": 55087.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Honda CR-V SPORT",
       "vin": "2HKRS4H56VH102650",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/b3f9c07ad050.html",
@@ -1400,28 +1323,6 @@
       "model": "CR-V",
       "condition": "new",
       "price": 46712.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V SPORT",
-      "vin": "2HKRS4H58VH103587",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/ccaa57bd7cf3.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 46712.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda CR-V SPORT",
-      "vin": "2HKRS4H50VH103275",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/0bd8d7afd4f8.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "new",
-      "price": 47262.0,
       "price_currency": "CAD"
     },
     {
@@ -1447,7 +1348,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V EX-L AWD",
+      "name": "2027 Honda HR-V EX-L",
       "vin": "3CZRZ2H73VM101705",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/9a0580ab1a79.html",
       "year": 2027,
@@ -1458,7 +1359,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V EX-L AWD",
+      "name": "2027 Honda HR-V EX-L",
       "vin": "3CZRZ2H70VM102004",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/9c2e1f6ab01c.html",
       "year": 2027,
@@ -1502,17 +1403,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V LX",
-      "vin": "3CZRZ1H32VM101119",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/af6db84469e1.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 34713.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Honda HR-V SPORT",
       "vin": "3CZRZ2H59VM107331",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/64d9c334d96a.html",
@@ -1543,17 +1433,6 @@
       "model": "HR-V",
       "condition": "new",
       "price": 43142.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda HR-V LX",
-      "vin": "3CZRZ1H38VM101593",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/4fde112a6eba.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "HR-V",
-      "condition": "new",
-      "price": 34163.0,
       "price_currency": "CAD"
     },
     {
@@ -1623,20 +1502,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda HR-V LX",
-      "vin": "3CZRZ2H33VM109168",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/8f81b6c9c23d.html",
+      "name": "2027 Honda HR-V SPORT",
+      "vin": "3CZRZ2H52VM109437",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/7c96ccd67352.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
       "condition": "new",
-      "price": 36487.0,
+      "price": 40442.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Honda HR-V EX-L",
-      "vin": "3CZRZ2H79VM109114",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/f6305502707d.html",
+      "vin": "3CZRZ2H73VM109545",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/cca46624429d.html",
       "year": 2027,
       "make": "Honda",
       "model": "HR-V",
@@ -1645,25 +1524,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Odyssey Black Edition Auto",
+      "name": "2027 Honda HR-V LX",
+      "vin": "3CZRZ1H30VM102074",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/2f3002fd07b0.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "new",
+      "price": 34263.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Odyssey BLACK EDITION",
       "vin": "5FNRL6H08VB500101",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/f3835fb37d63.html",
       "year": 2027,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 66007.0,
+      "price": 66846.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Odyssey Black Edition Auto",
+      "name": "2027 Honda Odyssey BLACK EDITION",
       "vin": "5FNRL6H07VB500011",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/aaf85dd193d9.html",
       "year": 2027,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 65457.0,
+      "price": 66296.0,
       "price_currency": "CAD"
     },
     {
@@ -1678,20 +1568,31 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Honda Odyssey Sport-L Auto",
+      "name": "2027 Honda Odyssey SPORT-L",
       "vin": "5FNRL6H73VB500732",
       "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/319fcab73162.html",
       "year": 2027,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "new",
-      "price": 58807.0,
+      "price": 59646.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Honda Odyssey TOURING",
+      "vin": "5FNRL6H87VB501231",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/9d5c78567203.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "new",
+      "price": 64207.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H81VB500113",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/2b7d98588e39.html",
+      "vin": "5FNYF9H8XVB500384",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/073038a7643e.html",
       "year": 2027,
       "make": "Honda",
       "model": "Passport",
@@ -1701,30 +1602,8 @@
     },
     {
       "name": "2027 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H83VB500193",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/aed4e3219a2e.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new",
-      "price": 65577.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H87VB500066",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/a4f28d58038d.html",
-      "year": 2027,
-      "make": "Honda",
-      "model": "Passport",
-      "condition": "new",
-      "price": 65577.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Honda Passport TRAILSPORT TOURING",
-      "vin": "5FNYF9H80VB500278",
-      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/bc3bebb86a25.html",
+      "vin": "5FNYF9H83VB500730",
+      "url": "https://willyml1979-dotcom.github.io/campus-honda-mirror/new/64a28174514a.html",
       "year": 2027,
       "make": "Honda",
       "model": "Passport",
